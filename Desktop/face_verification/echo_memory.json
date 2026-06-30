@@ -1,0 +1,86 @@
+{
+  "huseyn": [
+    {
+      "role": "user",
+      "content": "huseyn ofisə daxil oldu. Onu salamla.",
+      "timestamp": "2026-03-28T13:47:18.118036"
+    },
+    {
+      "role": "assistant",
+      "content": "Salam, HÃ¼seyn! Bu gÃ¼n ofisÉ xoÅ gÉlmisÉn. Ãmid edirÉm iÅ gÃ¼nÃ¼n uÄurla baÅlanÄ±b!",
+      "timestamp": "2026-03-28T13:47:18.119016"
+    },
+    {
+      "role": "user",
+      "content": "huseyn ofisə daxil oldu. Onu salamla.",
+      "timestamp": "2026-03-28T13:51:28.284520"
+    },
+    {
+      "role": "assistant",
+      "content": "Salam, HÃ¼seyn! YenÉ gÃ¶rmÉkdÉn Ã§ox Åadam, ofisÉ xoÅ gÉlmisÉn! Ãmid edirÉm bu gÃ¼n dÉ iÅlÉrin Ã§ox sÉmÉrÉli vÉ uÄurlu keÃ§ÉcÉk.",
+      "timestamp": "2026-03-28T13:51:28.287648"
+    },
+    {
+      "role": "user",
+      "content": "huseyn ofisə daxil oldu. Onu salamla.",
+      "timestamp": "2026-03-28T14:12:57.591918"
+    },
+    {
+      "role": "assistant",
+      "content": "Salam, HÃ¼seyn! YenÉ sÉni gÃ¶rmÉk Ã§ox xoÅdur, ofisÉ xoÅ gÉlmisÉn! Ãmid edirÉm gÃ¼nÃ¼n bundan sonra da enerjili vÉ uÄurla keÃ§ÉcÉk.",
+      "timestamp": "2026-03-28T14:12:57.597042"
+    },
+    {
+      "role": "user",
+      "content": "huseyn ofisə daxil oldu. Onu salamla.",
+      "timestamp": "2026-03-28T14:23:39.908474"
+    },
+    {
+      "role": "assistant",
+      "content": "Salam, HÃ¼seyn! YenÉ sÉni gÃ¶rmÉk Ã§ox Åadam, ofisÉ xoÅ gÉlmisÉn! Bu gÃ¼n iÅlÉrin necÉdir, hÉr Åey qaydasÄ±nda?",
+      "timestamp": "2026-03-28T14:23:39.913483"
+    },
+    {
+      "role": "user",
+      "content": "huseyn ofisə daxil oldu. Onu salamla.",
+      "timestamp": "2026-03-28T14:25:31.017424"
+    },
+    {
+      "role": "assistant",
+      "content": "Salam, Hüseyn! Yenə səni görmək çox şadam, ofisə xoş gəlmisən! Bu gün sənin üçün işlər necə gedir?",
+      "timestamp": "2026-03-28T14:25:31.017424"
+    },
+    {
+      "role": "user",
+      "content": "huseyn ofisə daxil oldu. Onu salamla.",
+      "timestamp": "2026-03-28T14:30:05.963030"
+    },
+    {
+      "role": "assistant",
+      "content": "Salam, Hüseyn! Yenə səni burada görmək məni çox sevindirdi, ofisə xoş gəlmisən! Bu gün günün necə başlayır?",
+      "timestamp": "2026-03-28T14:30:05.968268"
+    },
+    {
+      "role": "user",
+      "content": "huseyn ofisə daxil oldu. Onu salamla.",
+      "timestamp": "2026-03-28T17:09:55.691922"
+    },
+    {
+      "role": "assistant",
+      "content": "Salam, Hüseyn! Yenə səni ofisimizdə görmək çox xoşuma gəldi, günün necə keçir? Əla ki, bu gün də yanımızdasan, xoş gəlmisən!",
+      "timestamp": "2026-03-28T17:09:55.691922"
+    }
+  ],
+  "ismayil": [
+    {
+      "role": "user",
+      "content": "ismayil ofisə daxil oldu. Onu salamla.",
+      "timestamp": "2026-03-28T14:30:40.123347"
+    },
+    {
+      "role": "assistant",
+      "content": "Xoş gəldin, İsmayıl! Şənbə günündə ofisə gəlişin bizim üçün çox xoşbəxtedicidir. Ümid edirəm günün çox uğurlu və enerjili keçəcək!",
+      "timestamp": "2026-03-28T14:30:40.129346"
+    }
+  ]
+}
